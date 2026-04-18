@@ -1,0 +1,16 @@
+{
+  "task_id": "dogfooding-3-287",
+  "task_name": "小红书广告点击预测模型",
+  "task_type": "ml_web_app",
+  "difficulty": "medium",
+  "estimated_time": "2h",
+  "skills_required": [
+    "Python",
+    "Scikit-learn",
+    "FastAPI",
+    "Pandas",
+    "Matplotlib"
+  ],
+  "created_at": "2024-01-01T00:00:00Z",
+  "updated_at": "2024-01-01T00:00:00Z"
+}
